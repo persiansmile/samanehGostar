@@ -1,0 +1,161 @@
+{
+    "result": [
+        {
+            "id": 1,
+            "coverageType": [
+                {
+                    "id": 1,
+                    "name": " پوشش حوادث راننده  ",
+                    "code": "F09",
+                    "centInsCode": "2301",
+                    "parentId": 1
+                },
+                {
+                    "id": 2,
+                    "name": " 2 پوشش حوادث راننده  ",
+                    "code": "F10",
+                    "centInsCode": "2302",
+                    "parentId": 1
+                }
+            ],
+            "code": "Th0101",
+            "name": "بیمه شخص ثالث",
+            "introductionDate": "2022-06-10",
+            "supportDiscontinuationDate": "2121-03-20",
+            "comment": "بيمه شخص ثالث جبران خسارتهای مالی و بدنی اشخاص ثالـث را بـه عهـده دارد و تهیه آن طبق قانون اجباری است.",
+            "isActive": true
+        },
+        {
+            "id": 60,
+            "coverageType": [
+                {
+                    "id": 2,
+                    "name": " پوشش اجباری مالی و بدنی",
+                    "code": "F01",
+                    "centInsCode": "2301",
+                    "parentId": 60
+                },
+                {
+                    "id": 3,
+                    "name": "امراض خاص",
+                    "code": "F02",
+                    "centInsCode": "2302",
+                    "parentId": 60
+                },
+                {
+                    "id": 4,
+                    "name": "نقص عضو حادثه",
+                    "code": "F03",
+                    "centInsCode": "2303",
+                    "parentId": 60
+                },
+                {
+                    "id": 5,
+                    "name": "فوت حادثه",
+                    "code": "F04",
+                    "centInsCode": "2304",
+                    "parentId": 60
+                }
+            ],
+            "code": "H01",
+            "name": "عمر",
+            "introductionDate": "2024-03-11",
+            "supportDiscontinuationDate": "2024-03-18",
+            "comment": "test",
+            "isActive": false
+        },
+        {
+            "id": 61,
+            "coverageType": [
+                {
+                    "id": 3,
+                    "name": " پوشش مازاد مالی",
+                    "code": "E02",
+                    "centInsCode": "2401",
+                    "parentId": 61
+                },
+                {
+                    "id": 4,
+                    "name": " پوشش فوت حادثه ",
+                    "code": "E03",
+                    "centInsCode": "2402",
+                    "parentId": 61
+                }
+            ],
+            "code": "B02",
+            "name": "بیمه باربری",
+            "introductionDate": "2024-01-01",
+            "supportDiscontinuationDate": "2024-01-02",
+            "comment": "test",
+            "isActive": false
+        },
+        {
+            "id": 64,
+            "coverageType": [
+                {
+                    "id": 4,
+                    "name": " پوشش نقص عضو حادثه",
+                    "code": "B04",
+                    "centInsCode": "2501",
+                    "parentId": 64
+                },
+                {
+                    "id": 5,
+                    "name": " پوشش فوت حادثه",
+                    "code": "B05",
+                    "centInsCode": "2502",
+                    "parentId": 64
+                }
+            ],
+            "code": "H08",
+            "name": "حوادث راننده اتومبیل",
+            "introductionDate": "2024-01-12",
+            "supportDiscontinuationDate": "2024-01-15",
+            "comment": "",
+            "isActive": false
+        },
+        {
+            "id": 68,
+            "coverageType": [
+                {
+                    "id": 6,
+                    "name": " پوشش سرقت",
+                    "code": "F06",
+                    "centInsCode": "2301",
+                    "parentId": 68
+                }
+            ],
+            "code": "AC1",
+            "name": "بیمه حوادث",
+            "introductionDate": "2024-05-01",
+            "supportDiscontinuationDate": "2025-01-01",
+            "comment": "test",
+            "isActive": false
+        },
+        {
+            "id": 72,
+            "coverageType": [
+                {
+                    "id": 1,
+                    "name": " پوشش ماموریت خارج از کارگاه",
+                    "code": "D01",
+                    "centInsCode": "2701",
+                    "parentId": 72
+                },
+                {
+                    "id": 2,
+                    "name": "پوشش نوسان تعداد کارکنان",
+                    "code": "D02",
+                    "centInsCode": "2702",
+                    "parentId": 72
+                }
+            ],
+            "code": "Th0101",
+            "name": "بیمه مسئولیت  ",
+            "introductionDate": "2022-06-10",
+            "supportDiscontinuationDate": "2121-03-20",
+            "comment": "",
+            "isActive": false
+        }
+    ]
+}

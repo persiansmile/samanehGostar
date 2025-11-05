@@ -1,0 +1,71 @@
+<div class="modal-background">
+  <div class="modal-content">
+    <div style="display: flex; align-items: center; flex-direction: row-reverse; margin-bottom: 10px;">
+      <h2 style="font-weight: bold; font-size: 25px; margin: 0 auto;">محصول جديد</h2>
+      <button mat-icon-button (click)="onCancel()" class="close-btn">
+        <mat-icon style="margin-right: auto; color: #F44235;">close</mat-icon>
+      </button>
+    </div>
+    <mat-divider></mat-divider>
+    <div style="border: #F3F3F4 solid 1px; border-radius: 5px; margin: 5px; padding: 5px;">
+      <form dir="rtl" [formGroup]="productForm">
+        <div style="display: flex; max-width: 60%;">
+          <div style="margin: 10px;">
+            <mat-form-field appearance="outline">
+              <mat-label>نام</mat-label>
+              <input matInput placeholder="نام" formControlName="name">
+            </mat-form-field>
+          </div>
+          <div style="margin: 10px;">
+            <mat-form-field appearance="outline">
+              <mat-label>کد</mat-label>
+              <input matInput placeholder="کد" formControlName="id">
+            </mat-form-field>
+          </div>
+        </div>
+        <div style="display: flex; max-width: 60%;">
+          <div class="form-group" style="margin: 10px;">
+            <mat-form-field appearance="outline" style="max-width: 214px;">
+              <mat-label>تاریخ عرضه</mat-label>
+              <input matInput [matDatepicker]="picker" formControlName="startDate">
+              <mat-datepicker-toggle matIconSuffix [for]="picker"></mat-datepicker-toggle>
+              <mat-datepicker #picker></mat-datepicker>
+            </mat-form-field>
+          </div>
+          <div class="form-group" style="margin: 10px;">
+              <mat-form-field appearance="outline" style="max-width: 214px;">
+              <mat-label>تاریخ توقف</mat-label>
+              <input matInput [matDatepicker]="picker2" formControlName="stopDate">
+              <mat-datepicker-toggle matIconSuffix [for]="picker2"></mat-datepicker-toggle>
+              <mat-datepicker #picker2></mat-datepicker>
+            </mat-form-field>
+          </div>
+        </div>
+        <div style="display: flex; max-width: 60%;">
+          <div class="form-group" style="margin: 10px;">
+            <mat-form-field>
+              <mat-label>وضعیت</mat-label>
+              <mat-select formControlName="isActive">
+                @for (state of states; track state) {
+                <mat-option [value]="state.value">{{state.viewValue}}</mat-option>
+                }
+              </mat-select>
+            </mat-form-field>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="description">شرح</label>
+          <textarea id="description" formControlName="comment"></textarea>
+        </div>
+        <div style="display: flex; justify-content: flex-end;">
+          <button mat-icon-button type="submit" style="background-color: #617E8C; width: 60px;
+          border-radius: 5px; color:white; font-size: 14px; font-weight: bolder;
+          text-align: center;" (click)="onSubmit()">ثبت</button>
+          <button mat-icon-button type="button" style="background-color: #F44235; width: 86px;
+          border-radius: 5px; margin-inline: 10px; color:white; font-size: 14px; font-weight: bolder;
+          text-align: center;" (click)="onCancel()">انصراف</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
